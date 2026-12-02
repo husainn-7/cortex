@@ -1,0 +1,35 @@
+{
+    "model": "CORTEX",
+    "metrics": {
+        "validation_loss": 1.9556968092918396,
+        "perplexity": 7.068842943431007,
+        "next_token_accuracy": 0.420009765625,
+        "evaluated_token_positions": 204800,
+        "evaluation_seconds": 3.594779400002153,
+        "parameters": 116289,
+        "checkpoint_step": 5000
+    },
+    "generation_experiments": [
+        {
+            "temperature": 0.3,
+            "generation_seconds": 3.426875999997719,
+            "characters_per_second": 145.90548359506815,
+            "unique_word_ratio": 0.39473684210526316,
+            "generated_text": "KING:\nI that well that the my hearth sould and the the my sourse\nThe say the the sof the man the grears,\nAnd the the the sight the seeeent the but lead be the the the shee preath,\nWhe shall the come and the me the she him.\n\n\nCORIOLANUS:\nThe the the sir and the the and the come,\nAnd the and so the the and the the the shee so the the shall of the and the the the this make and the of the of the word,\nThe sir, and and the heave the the now the the mand the not the so shall heave with\nThat he so he he hav"
+        },
+        {
+            "temperature": 0.8,
+            "generation_seconds": 2.8810018000003765,
+            "characters_per_second": 173.5507419675804,
+            "unique_word_ratio": 0.7920792079207921,
+            "generated_text": "KING:\nI thou far the you morre the not on the bend fe the eread heed\nlamst to dreactal and of the not so turtion.\n\nGROLEO:\nA the meneme that not low my beare of harges not prenten theey\nAs bothen has and do me besd thee how and hom.\n\n\nDUCEOLIO:\n\nThey home do for haave the courself would,\nThe be mue combre sto do the fas reseeed on prome.\n\n\nCLORIONCES:\nStrome hof stay shem ringst the woords wisd a your his\nWay wance we heave this and in to out nowld,\nWith san for the deier tuntagen they sure wear.\n\nWA"
+        },
+        {
+            "temperature": 1.2,
+            "generation_seconds": 2.4739902000001166,
+            "characters_per_second": 202.1026599054339,
+            "unique_word_ratio": 0.9764705882352941,
+            "generated_text": "KING:\nAst quens\nThan you morre the no, onot noblem fe thou fear heed\nlamstro!\n\nKISSIVINGHES:\nGod,gnly so,\nTwo to it'u\nIereie cammenneme'n, hen, the how by them and for neeep,\nFaln if Git, thoughnir his, but Wen codied hing.\nFORIOLANIUS:\nThe wuld\nThey home diff thoual wen\nseequer'obs; cony I thate ancs bre sto do wen:\nTherenceren evichis tof cfriaten,\nSothe thas bisemast miring; o-highton,\nAnd didje scieidy this nour poomaintiom.\n\nBUn:\nYou juicy wir, is not now you:\nBefing\nMunwagen juryist a wen winke"
+        }
+    ]
+}
